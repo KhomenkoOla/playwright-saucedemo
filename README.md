@@ -28,5 +28,5 @@ Install dependencies:
 
 ```bash
 npm install
-npm test
+npm.cmd test
 npx playwright show-report
